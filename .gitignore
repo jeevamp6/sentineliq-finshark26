@@ -1,0 +1,10 @@
+fvenv/
+frontend/node_modules/
+backend/__pycache__/
+audit_trail.enc
+.DS_Store
+.env
+frontend/.env
+sentineliq.zip
+sentineliqdata/
+*.csv
